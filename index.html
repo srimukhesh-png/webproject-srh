@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SRH Fan Page</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="nav">
+  <button class="nav-link active" onclick="showPage('home')">Home</button>
+  <button class="nav-link" onclick="showPage('players')">Players</button>
+  <button class="nav-link" onclick="showPage('fan')">Fan Sticker</button>
+</div>
+
+<div id="home" class="page active">
+  <h1>🟠 Sunrisers Hyderabad</h1>
+  <p>Welcome to the Orange Army 🔥</p>
+
+  <div class="home-section">
+    <h2>🏆 Achievements</h2>
+    <div class="achievements">
+      <div class="ach-card">
+        <img src="victory.webp">
+        <p>IPL Champions - 2016</p>
+      </div>
+      <div class="ach-card">
+        <img src="playoffs.jpeg">
+        <p>Playoff Regulars</p>
+      </div>
+      <div class="ach-card">
+        <img src="bowling.jpeg">
+        <p>Bowling Dominance Era</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="home-section">
+    <h2>🔥 Fan Moments</h2>
+    <div class="slider">
+      <div class="slides">
+        <img src="venkatesh.webp">
+        <img src="srh_owner.jpeg">
+        <img src="fans.jpeg">
+      </div>
+    </div>
+  </div>
+
+  <div class="home-section">
+    <h2>🎥 Match Highlights</h2>
+    <div class="video">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/94PXzm5lJxM" allowfullscreen></iframe>
+    </div>
+  </div>
+</div>
+
+<div id="players" class="page">
+  <h2>Squad</h2>
+  <div class="cards">
+    <div class="card">Travis Head</div>
+    <div class="card">Ishan Kishan</div>
+    <div class="card">Heinrich Klaasen</div>
+    <div class="card">Aniket Verma</div>
+    <div class="card">Smaran Ravichandran</div>
+    <div class="card">Salil Arora</div>
+    <div class="card">Pat Cummins (C)</div>
+    <div class="card">Abhishek Sharma</div>
+    <div class="card">Liam Livingstone</div>
+    <div class="card">Nitish Kumar Reddy</div>
+    <div class="card">Kamindu Mendis</div>
+    <div class="card">Jack Edwards</div>
+    <div class="card">Harshal Patel</div>
+    <div class="card">Jaydev Unadkat</div>
+    <div class="card">Eshan Malinga</div>
+    <div class="card">Bhuvneshwar Kumar</div>
+    <div class="card">T. Natarajan</div>
+    <div class="card">Mayank Markande</div>
+    <div class="card">Brydon Carse</div>
+    <div class="card">Zeeshan Ansari</div>
+    <div class="card">Shivam Mavi</div>
+    <div class="card">Sakib Hussain</div>
+    <div class="card">Onkar Tarmale</div>
+    <div class="card">Amit Kumar</div>
+    <div class="card">Praful Hinge</div>
+  </div>
+</div>
+
+<div id="fan" class="page">
+  <h2>Create Your SRH Sticker 🔥</h2>
+  <input type="text" id="nameInput" placeholder="Enter your name">
+  <button onclick="generateSticker()">Generate</button>
+  <canvas id="stickerCanvas"></canvas>
+  <br>
+  <button id="downloadBtn" onclick="downloadSticker()">Download</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
